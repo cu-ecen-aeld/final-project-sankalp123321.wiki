@@ -36,18 +36,23 @@ Board borrowed for this project:
 2. C/C++ : Language used for developement.
 3. Linux : Target OS for the library.
 4. Busybox : Used in conjunction with buildroot to populate rootfs.
-5. GNU Makefile: helps in dependency based compilations.
+5. GNU Makefile: helps in dependency based compilations.  
 
 # Previously Discussed Content
-1. Assignment on IPC using sockets.
-2. Buildroot in Assignments and Mastering Embedded Linux Programming.
-3. pThreads from Assignments.
+1. Assignment on IPC using sockets.  
+2. Buildroot in Assignments and Mastering Embedded Linux Programming.  
+3. pThreads from Assignments.  
 
 # New Content
-1. Design orientation.
-2. Process supervision.
-3. Easy use of intra process and inter process communication.
-4. 
+1. Easy use of intra-process and inter-process communication.  
+2. Process supervision.  
+3. Message status notifications.  
+4. Asynchronous communication.  
+5. TCP and UDP support.  
+
 # Shared Material
+1. Code from Server implementation from ECEN5713: https://github.com/cu-ecen-aeld/assignments-3-and-later-sankalp123321/blob/master/server/aesdsocket.c
+
 # Source Code Organization
+Project Repo:   
 # Schedule Page
