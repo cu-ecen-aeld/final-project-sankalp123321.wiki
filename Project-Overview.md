@@ -13,6 +13,9 @@ The proeject is aimed at builidng a generic Inter Process Communication Library.
 
 These features makes the use of library more integrated with an application and provides robust inter process communication.
 
+# Block Diagram
+![](https://github.com/cu-ecen-aeld/final-project-sankalp123321/blob/main/lib.jpg)
+
 # Target Build System
 For this assignment, Buildroot will be used for building the application with for beaglebone.  
 Target build systems include:
