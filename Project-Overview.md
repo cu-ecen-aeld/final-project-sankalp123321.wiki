@@ -9,10 +9,6 @@ The proeject is aimed at builidng a generic Inter Process Communication Library.
 4. Easy exchange of messages.
 5. Non blocking way of receiving messages.
 
-# Future Work
-1. Application supervision.
-2. Thread notification system.
-
 These features makes the use of library more integrated with an application and provides robust inter process communication.
 
 # Block Diagram
@@ -59,5 +55,10 @@ Board borrowed for this project:
 1. Code from Server implementation from ECEN5713: https://github.com/cu-ecen-aeld/assignments-3-and-later-sankalp123321/blob/master/server/aesdsocket.c
 
 # Source Code Organization
-Project Repo:   
+[Project Repo](https://github.com/cu-ecen-aeld/final-project-sankalp123321)
 # Schedule Page
+[Schedule Page](https://github.com/cu-ecen-aeld/final-project-sankalp123321/wiki/Final-Project-Assignment-Schedule-Page-Template)
+
+# Future Work
+1. Application supervision.
+2. Thread notification system.
