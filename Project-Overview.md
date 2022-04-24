@@ -8,8 +8,10 @@ The proeject is aimed at builidng a generic Inter Process Communication Library.
 3. A buffer management system for thread communication.
 4. Easy exchange of messages.
 5. Non blocking way of receiving messages.
-6. Application supervision.
-7. Thread notification system.
+
+# Future Work
+1. Application supervision.
+2. Thread notification system.
 
 These features makes the use of library more integrated with an application and provides robust inter process communication.
 
