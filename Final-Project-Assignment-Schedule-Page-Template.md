@@ -12,4 +12,4 @@
 | Sprint 3 | ✔️ | Sankalp | [packet processor](https://github.com/cu-ecen-aeld/final-project-sankalp123321/issues/8) |
 | Sprint 3 | ✔️ | Sankalp | [async message router](https://github.com/cu-ecen-aeld/final-project-sankalp123321/issues/9) |
 | Sprint 3 | ✔️ | Sankalp | [buildroot](https://github.com/cu-ecen-aeld/final-project-sankalp123321/issues/11) |
-| Sprint 3 | ➕ | Sankalp | [Acking mechanism](https://github.com/cu-ecen-aeld/final-project-sankalp123321/issues/10) |
+| Sprint 3 | ✔️ | Sankalp | [Acking mechanism](https://github.com/cu-ecen-aeld/final-project-sankalp123321/issues/10) |
